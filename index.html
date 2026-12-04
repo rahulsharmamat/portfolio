@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rahul Sharma Portfolio</title>
+<meta name="description" content="Rahul Sharma — AI automation, growth marketing and content. 12+ years across VerSe Innovations, ByteDance, Alibaba UC Browser, Trell, HCL, IBM and AppsForBharat.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a personal site judged by hiring leaders; confident, editorial, crisp
+   IDEA a magazine issue about one content leader: cover, career spread, case files, a work library of real pieces
+   PICTURE the career as one band at true time scale, every employer an equal printed block, beside his portrait
+   COLOUR Rahul's own system: paper #FAF9F6, ink #0D1117, blue #2B4BFF, coral #FF4D3D, lime #C9F227, violet, amber
+   TYPE Archivo 900 display + Inter text + Instrument Serif italic for one pull quote
+   LAYOUT title and portrait across the top, band beneath, figures row; phone stacks the band into a list */
+:root{color-scheme:light dark;--bg:light-dark(#FAF9F6,#0D1117);--ink:light-dark(#0D1117,#F2F1EC);--mute:light-dark(#555b66,#a3a9b3);--line:light-dark(#e3e1da,#262c36);--card:light-dark(#ffffff,#161b23);--blue:#2B4BFF;--coral:#FF4D3D;--lime:#C9F227;--violet:#7B3FF2;--amber:#FFB020}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,48px);font-weight:900}h3{font-size:20px;font-weight:700}
+p{margin:0 0 12px}a{color:inherit}img{max-width:100%;display:block}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:18px;color:var(--mute);max-width:64ch;margin-top:14px}
+.ext::after{content:" ↗";font-weight:400}
+
+@media print{
+*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;transition:none!important;animation:none!important}
+@page{size:A4;margin:0}
+html{scroll-behavior:auto}
+body{font-size:14px}
+.nav,.lb,#copy,.bld details{display:none!important}
+html{zoom:.82}
+.band{padding-block:26px!important}
+.ac,.rp,.ar,.reel,.ig,.ec,.cs,.job,.sh,.deckrow,.ag,.wr>div,.soc,.vc,.dk,.art,.fg,.bstat,.figs,.ic,.w,.edu div,.gal button,.strip button,.tl,.decks,.cstat,.bwall,.kpis,.flow,.top,.btop,.blk>div:first-child{break-inside:avoid;page-break-inside:avoid}
+h1,h2,h3,.bh,.sub,.sub2,.yrs{break-after:avoid;page-break-after:avoid}
+.strip{overflow:visible;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.strip button,.deckrow .strip button{width:auto!important}
+.strip img{aspect-ratio:auto!important;object-fit:contain!important;height:auto}
+.wr{grid-template-columns:1fr!important}
+.ag{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+.blk{grid-template-columns:1fr!important;gap:10px!important}
+.shg{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cg{gap:12px}
+.reels{grid-template-columns:repeat(5,minmax(0,1fr))}
+.reel{aspect-ratio:3/4}
+.auto{grid-template-columns:repeat(2,minmax(0,1fr))}
+.repos{grid-template-columns:repeat(2,minmax(0,1fr))}
+.vgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gal{grid-template-columns:repeat(6,minmax(0,1fr))}
+
+.bld,.cases,.contact{box-decoration-break:clone;-webkit-box-decoration-break:clone}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+.mark{font:900 18px Archivo,sans-serif;text-decoration:none;margin-right:auto}
+.mark span{display:inline-block;width:10px;height:10px;background:var(--coral);border-radius:50%;margin-left:3px}
+.nav nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;font-weight:500}
+.nav nav a{text-decoration:none;padding:6px 0}.nav nav a:hover{color:var(--blue)}
+@media(max-width:700px){.nav nav{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:2px}.nav nav a{flex:none}}
+.cta{background:var(--ink);color:var(--bg)!important;padding:8px 14px!important;border-radius:999px}
+</style>
+<header class="nav"><div class="wrap">
+<a class="mark" href="#build">Rahul Sharma<span></span></a>
+<nav><a href="#build">AI and builds</a><a href="#writing">Articles</a><a href="#top">Career</a><a href="#highlights">Highlights</a><a href="#cases">Case studies</a><a href="#video">Video</a><a href="#library">Work library</a><a href="#skills">Skills</a><a class="cta" href="#contact">Contact</a></nav>
+</div></header>
+
+
+<style>
+.bld{background:#0D1117;color:#F2F1EC;--mu:#a3a9b3;--ln:#262c36;--cd:#161b23}
+.bld .lede{color:var(--mu)}
+.bld h1{font-size:clamp(40px,6.6vw,84px);font-weight:900;max-width:17ch}
+.btop{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
+.bme{width:clamp(150px,20vw,260px)}
+@media(max-width:560px){.btop{grid-template-columns:1fr}.bme{order:-1;width:120px}}
+.bld h1 em{font-style:normal;color:var(--lime)}
+.kick{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.kick span{border:1.5px solid #F2F1EC;border-radius:999px;padding:5px 12px;font-size:14px;font-weight:600}
+.kick span.on{background:var(--lime);border-color:var(--lime);color:#0D1117}
+.bstat{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:1px;background:var(--ln);border:1px solid var(--ln);border-radius:16px;overflow:hidden;margin-top:28px}
+.bstat a{background:#0D1117;padding:18px 20px;text-decoration:none;display:block}
+.bstat a:hover{background:var(--cd)}
+.bstat b{display:block;font:900 clamp(32px,4vw,48px)/1 Archivo;letter-spacing:-.03em;color:var(--lime)}
+.bstat span{font-size:14px;color:var(--mu)}
+.bh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;margin-top:52px;padding-top:22px;border-top:1px solid var(--ln)}
+.bh h2{font-size:clamp(26px,3.4vw,38px)}
+.bh a{font-weight:600;font-size:15px;color:var(--lime)}
+.bh p{color:var(--mu);margin:8px 0 0;flex-basis:100%;max-width:70ch}
+.auto{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,21em),1fr));gap:14px;margin-top:22px}
+.ac{background:var(--cd);border:1px solid var(--ln);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:9px}
+.ac .top2{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ac .n{font:700 13px Inter;color:var(--mu)}
+.live{font:700 12px Inter;color:#0D1117;background:var(--lime);border-radius:999px;padding:3px 9px;white-space:nowrap}
+.live.off{background:#2b313b;color:#d7dbe0}
+.ac h3{font-size:19px;color:#fff}
+.ac p{font-size:15px;color:#cfd3d9;margin:0}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:12.5px;font-weight:600}
+.flow span{background:#222935;border:1px solid #333b48;border-radius:7px;padding:3px 8px}
+.flow i{font-style:normal;color:var(--lime)}
+.ac .more{margin-top:auto;font-size:14px;font-weight:600;color:var(--lime)}
+.repos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17em),1fr));gap:14px;margin-top:22px}
+.rp{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:16px;text-decoration:none;display:flex;flex-direction:column;gap:8px}
+.rp:hover{border-color:var(--lime)}
+.rp b{font:700 16px Archivo;color:#fff;display:flex;gap:8px;align-items:center;overflow-wrap:anywhere}
+.rp b::before{content:"";width:16px;height:16px;flex:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23C9F227' d='M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.71 1.71.75.75 0 0 1-1.06 1.06A2.5 2.5 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.71A2.5 2.5 0 0 1 4.5 9h8Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.rp span{font-size:14px;color:#cfd3d9}
+.rp em{font-style:normal;font-size:12.5px;color:var(--mu);margin-top:auto}
+.wr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin-top:22px}
+.wr h3{font-size:20px;color:#fff;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.wr h3 a{font:600 14px Inter;color:var(--lime)}
+.cnt{font:500 14px Inter;color:var(--mu);margin:4px 0 12px}
+.ag{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ar{text-decoration:none;background:var(--cd);border:1px solid var(--ln);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.ar:hover{border-color:var(--lime)}
+.ar img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.ar b{display:block;padding:9px 11px 11px;font:600 14px/1.35 Inter;color:#fff}
+.bld details{margin-top:14px;border:1px solid var(--ln);border-radius:12px;background:var(--cd)}
+.bld summary{cursor:pointer;padding:12px 14px;font-weight:600;font-size:15px;min-height:44px}
+.alist{max-height:340px;overflow:auto;padding:0 14px 12px;display:grid;gap:2px}
+.alist a{font-size:14px;text-decoration:none;padding:5px 0;border-bottom:1px solid var(--ln);display:flex;gap:10px;justify-content:space-between}
+.alist a:hover{color:var(--lime)}
+.alist small{color:var(--mu);white-space:nowrap}
+.soc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.ig{border-radius:18px;padding:20px;text-decoration:none;color:#fff;display:flex;flex-direction:column;gap:10px;background:linear-gradient(135deg,#7B3FF2,#FF4D3D 60%,#FFB020)}
+.ig:nth-child(2){background:linear-gradient(135deg,#2B4BFF,#7B3FF2)}
+.ig:nth-child(3){background:linear-gradient(135deg,#FF4D3D,#FFB020)}
+.ig .h{display:flex;align-items:center;gap:10px;font:700 16px Archivo}
+.ig .h i{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.22) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2'%3E%3Crect x='3' y='3' width='18' height='18' rx='5'/%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Ccircle cx='17.5' cy='6.5' r='1' fill='white'/%3E%3C/svg%3E") center/24px no-repeat;flex:none}
+.ig b{font:900 clamp(40px,5vw,56px)/1 Archivo;letter-spacing:-.03em}
+.ig span{font-size:15px;opacity:.95}
+.ig em{font-style:normal;font-weight:700;font-size:14px;margin-top:auto}
+
+.ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--k);flex:none;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.ico svg{width:28px;height:28px;fill:none;stroke:#0D1117;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ac{border-top:4px solid var(--k)}
+.ac .top2{align-items:flex-start}
+.ac .meta{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.rp{border-top:4px solid var(--k);flex-direction:row;gap:14px;align-items:flex-start}
+.rp .rb{display:flex;flex-direction:column;gap:8px;min-width:0;flex:1;height:100%}
+.rp .ico{width:46px;height:46px}
+.rp b::before{display:none}
+.collab{margin-top:30px}
+.cstat{display:flex;flex-wrap:wrap;gap:10px 28px;margin:6px 0 18px}
+.cstat b{font:900 34px/1 Archivo;color:var(--lime);display:block}.cstat span{font-size:14px;color:var(--mu)}
+.bwall{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.bwall span{font:800 15px Archivo;letter-spacing:-.01em;padding:9px 14px;border-radius:10px}
+.reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,158px),1fr));gap:12px}
+.reel{position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;text-decoration:none;color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:12px;background:linear-gradient(160deg,var(--a),var(--b));isolation:isolate}
+.reel::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(135deg,rgba(255,255,255,.06) 0 2px,transparent 2px 14px)}
+.reel .cat{font:600 11.5px Inter;background:rgba(0,0,0,.28);border-radius:999px;padding:3px 8px;align-self:flex-start}
+.reel .pl{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.9);align-self:center;display:grid;place-items:center;transition:transform .2s}
+.reel .pl::after{content:"";border-left:14px solid #0D1117;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.reel:hover .pl{transform:scale(1.12)}
+.reel b{font:900 20px/1.05 Archivo;letter-spacing:-.02em;display:block}
+.reel small{display:block;font-size:12.5px;line-height:1.3;opacity:.92;margin-top:4px}
+.reel em{font-style:normal;font-size:12px;font-weight:700;margin-top:6px;display:block}
+.sub2{font:700 18px Archivo;color:#fff;margin:26px 0 12px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline}
+.sub2 span{font:500 14px Inter;color:var(--mu)}
+@media(max-width:900px){.wr{grid-template-columns:1fr}.soc{grid-template-columns:1fr}}
+@media(max-width:460px){.ag{grid-template-columns:1fr}}
+</style>
+<section class="band bld" id="build"><div class="wrap">
+<div class="btop"><h1>Rahul Sharma. I build with AI, automate the busywork and <em>write in public.</em></h1><div class="me bme"><img src="img/s000.webp" alt="Rahul Sharma" width="240" height="240"></div></div>
+<div class="kick"><span class="on">AI enthusiast and builder</span><span>n8n automation</span><span>Claude skills and agents</span><span>Open source on GitHub</span><span>64K+ Instagram audience</span><span>13 paid brand collaborations</span></div>
+<p class="lede">Content strategist by training, builder by habit. Everything in this first section I made myself: live automations, public code, 155 published articles and my own audience.</p>
+<div class="bstat">
+<a href="#auto"><b>54</b><span>n8n workflows built, 44 running live</span></a>
+<a href="#repos"><b>8</b><span>public GitHub repositories</span></a>
+<a href="#writing"><b>155</b><span>articles published on two company blogs</span></a>
+<a href="#social"><b>64K+</b><span>followers across 3 Instagram accounts</span></a>
+</div>
+
+<div class="bh" id="auto"><h2>Automations I run on n8n</h2><a class="ext" href="https://github.com/rahulsharmamat/n8n-marketing-automations">Workflows on GitHub</a><p>Production systems, not demos: scheduled, logged, with AI fallbacks and suppression lists. Most use Gemini with Groq as a backup, and every run leaves an audit trail.</p></div>
+<div class="auto" id="autoGrid"></div>
+
+<div class="bh" id="repos"><h2>Open source on GitHub</h2><a class="ext" href="https://github.com/rahulsharmamat">github.com/rahulsharmamat</a><p>Tools, skills and lists I publish for other marketers, plus the code behind my own sites.</p></div>
+<div class="repos" id="repoGrid"></div>
+
+<div class="bh" id="writing"><h2>Articles I have written</h2><p>Researched, sourced articles on marketing, compliance, AI and hiring, published daily through the automations above.</p></div>
+<div class="wr">
+<div><h3>Instant Production <a class="ext" href="https://instantproduction.in/blog">instantproduction.in/blog</a></h3><p class="cnt">81 articles · content strategy, performance marketing, influencer marketing, AI video</p><div class="ag" id="ipFeat"></div>
+<details><summary>See all 81 Instant Production articles</summary><div class="alist" id="ipAll"></div></details></div>
+<div><h3>Hireonix AI <a class="ext" href="https://hireonixai.com/blogs">hireonixai.com/blogs</a></h3><p class="cnt">74 articles · AI in hiring, assessments, interviews, campus placements</p><div class="ag" id="hxFeat"></div>
+<details><summary>See more Hireonix AI articles</summary><div class="alist" id="hxAll"></div></details></div>
+</div>
+
+<div class="bh" id="social"><h2>A personal brand I built myself</h2><p>Three Instagram accounts I grew and run, and the paid brand work that came from them: 13 brands, 16 creator collaborations and 8 digital ad films.</p></div>
+<div class="soc">
+<a class="ig" href="https://www.instagram.com/iamrahul.ai/"><div class="h"><i></i>@iamrahul.ai</div><b>38K+</b><span>followers · AI tools, workflows and news</span><em class="ext">View profile</em></a>
+<a class="ig" href="https://www.instagram.com/instantproduction.in/"><div class="h"><i></i>@instantproduction.in</div><b>16K+</b><span>followers · video, ads and creative work</span><em class="ext">View profile</em></a>
+<a class="ig" href="https://www.instagram.com/aurbtaorahul/"><div class="h"><i></i>@aurbtaorahul</div><b>10K+</b><span>followers · comedy, relationships and lifestyle</span><em class="ext">View profile</em></a>
+</div>
+
+<div class="collab" id="collabs">
+<h3 style="font-size:clamp(24px,3vw,32px);color:#fff">Paid brand collaborations</h3>
+<p class="lede" style="margin-top:8px">Concept, script, shoot and edit by me, for national brands in grooming, fashion, food, skincare and travel. Every collaboration below was paid.</p>
+<div class="cstat"><div><b>13</b><span>brands</span></div><div><b>16</b><span>creator collaborations</span></div><div><b>8</b><span>digital ad films on brand handles</span></div></div>
+<div class="bwall" id="bwall"></div>
+<div class="sub2">Creator collaborations <span>Posted on my Instagram</span></div>
+<div class="reels" id="reelsA"></div>
+<div class="sub2">Digital ad films <span>Shot for the brands and run on their own Instagram handles</span></div>
+<div class="reels" id="reelsB"></div>
+</div>
+</div></section>
+<style>
+.hero{padding-top:clamp(36px,5vw,72px)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:end}
+.hero .h1x{font-size:clamp(42px,7.4vw,96px);font-weight:900;max-width:14ch}
+.me{width:clamp(120px,16vw,200px);aspect-ratio:1;border-radius:50%;overflow:hidden;border:6px solid var(--lime);background:var(--line)}
+.me img{width:100%;height:100%;object-fit:cover;object-position:40% 30%}
+.role{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.pill{border:1.5px solid var(--ink);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:600}
+.pill.on{background:var(--lime);border-color:var(--lime);color:#0D1117}
+.tl{margin-top:clamp(30px,4vw,52px)}
+.yrs{display:flex;justify-content:space-between;font:600 13px Inter;color:var(--mute);margin-bottom:8px}
+.track{position:relative;height:110px;border-radius:14px;overflow:hidden;background:var(--line)}
+.seg{position:absolute;top:0;bottom:0;display:flex;align-items:flex-end;padding:10px;border-right:2px solid var(--bg);color:#fff;font:700 13px/1.15 Archivo;text-decoration:none}
+.seg:hover{filter:brightness(1.1)}
+.labs{position:relative;height:84px;margin-top:8px}
+.lab{position:absolute;font-size:13px;line-height:1.3;border-left:1.5px solid var(--ink);padding-left:7px;white-space:nowrap}
+.lab b{display:block;font:700 14px Archivo}.lab span{color:var(--mute)}.lab.low{top:40px}
+.tl-list{display:none}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:24px}
+.fg{background:var(--bg);padding:16px 18px}
+.fg b{display:block;font:900 clamp(28px,3.6vw,42px)/1 Archivo;letter-spacing:-.03em}
+.fg span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.track,.labs,.yrs{display:none}.tl-list{display:grid;gap:8px}.tl-list a{display:grid;grid-template-columns:10px 1fr auto;gap:12px;align-items:center;font-size:15px;text-decoration:none}.tl-list i{width:10px;height:38px;border-radius:4px}.tl-list em{font-style:normal;color:var(--mute);white-space:nowrap;font-size:13px}}
+@media(max-width:560px){.top{grid-template-columns:1fr}.me{order:-1}}
+</style>
+<section class="band hero" id="top"><div class="wrap">
+<div class="top">
+<h2 class="h1x">I build AI-powered growth engines that run on content.</h2>
+</div>
+<div class="role"><span class="pill on">AI growth and content marketing leader</span><span class="pill">12+ years · 7 companies</span><span class="pill">Automation, content, performance</span><span class="pill">Noida, India · open to relocate</span></div>
+<p class="lede">12+ years of turning business goals into growth: the content and campaigns that bring users in, and the AI automations that scale them. Across news and short-video platforms, social commerce, ad-tech, enterprise B2B and consumer apps.</p>
+<div class="tl" aria-label="Career timeline 2013 to today">
+<div class="yrs" id="yrs"></div>
+<div class="track" id="track"></div>
+<div class="labs" id="labs"></div>
+<div class="tl-list" id="tlList"></div>
+</div>
+<div class="figs">
+<div class="fg"><b>+8%</b><span>daily active users, Josh</span></div>
+<div class="fg"><b>500K+</b><span>YouTube subscribers in 6 months, OneIndia</span></div>
+<div class="fg"><b>12%</b><span>CTR and retention lift, TikTok</span></div>
+<div class="fg"><b>1,000+</b><span>short video ads produced</span></div>
+<div class="fg"><b>3.2x</b><span>B2B ROAS, ValueLeaf</span></div>
+</div>
+</div></section>
+
+<style>
+.hl{background:var(--card);border-block:1px solid var(--line)}
+.emp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19em),1fr));gap:16px;margin-top:30px}
+.ec{border:1px solid var(--line);border-radius:18px;background:var(--bg);padding:20px;display:flex;flex-direction:column;gap:10px;border-top:6px solid var(--c)}
+.ec .yr{font:700 13px Inter;color:var(--mute)}
+.ec h3{font-size:22px}.ec .rl{font-size:14px;font-weight:600;color:var(--mute);margin-top:-4px}
+.ec ul{margin:0;padding-left:18px;font-size:15px;display:grid;gap:6px}
+.ec .big{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:6px}
+.ec .big span{background:color-mix(in srgb,var(--c) 16%,transparent);border-radius:999px;padding:4px 10px;font:700 13px Archivo;white-space:nowrap}
+</style>
+<section class="band hl" id="highlights"><div class="wrap">
+<h2>Highlights from every role</h2>
+<p class="lede">Seven companies, one through-line: content that moves a product number.</p>
+<div class="emp" id="emp"></div>
+</div></section>
+
+<style>
+.cases{background:#0D1117;color:#F2F1EC}
+.cases .lede{color:#a3a9b3}
+.cg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
+.cs{border-radius:20px;padding:clamp(20px,3vw,30px);display:flex;flex-direction:column;gap:12px}
+.cs .tag{font-size:13px;font-weight:600;opacity:.85}
+.cs h3{font-size:clamp(23px,2.5vw,30px);font-weight:900}
+.cs dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0}
+.cs dt{font-weight:700}.cs dd{margin:0}
+.kpis{display:flex;flex-wrap:wrap;gap:8px}
+.kpis span{background:rgba(255,255,255,.18);border-radius:999px;padding:6px 12px;font:700 14px Archivo;white-space:nowrap}
+.docs{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.docs a{font-size:14px;font-weight:600;border:1.5px solid currentColor;border-radius:10px;padding:7px 11px;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
+.docs a:hover{background:rgba(255,255,255,.15)}
+.c1{background:var(--coral);color:#fff}.c2{background:var(--lime);color:#0D1117}.c3{background:var(--violet);color:#fff}.c4{background:#F2F1EC;color:#0D1117}.c5{background:var(--amber);color:#0D1117}.c6{background:var(--blue);color:#fff}
+.c2 .kpis span,.c4 .kpis span,.c5 .kpis span{background:rgba(13,17,23,.1)}
+.c2 .docs a:hover,.c4 .docs a:hover,.c5 .docs a:hover{background:rgba(13,17,23,.08)}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.strip button{flex:none;width:min(260px,70vw);scroll-snap-align:start;border:0;padding:0;border-radius:10px;overflow:hidden;cursor:zoom-in;background:#222}
+.strip img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.deckrow{margin-top:28px;background:#161b23;border:1px solid #262c36;border-radius:20px;padding:clamp(18px,2.5vw,26px)}
+.deckrow h3{font-size:22px;color:#fff}.deckrow p{color:#a3a9b3;font-size:15px;margin:6px 0 14px}
+.deckrow .strip button{width:min(300px,72vw)}
+.reel{background:#222 var(--img) center/cover no-repeat!important}
+.reel::before{background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 45%,rgba(0,0,0,.88) 100%)!important}
+.reel .pl{background:rgba(255,255,255,.85)}
+.reel .cat{background:var(--a)}
+.quote{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.2;margin-top:40px;max-width:30ch}
+@media(max-width:760px){.cg{grid-template-columns:1fr}}
+</style>
+<section class="band cases" id="cases"><div class="wrap">
+<h2>Case studies</h2>
+<p class="lede">The problem, what I did, what changed, and the original decks.</p>
+<div class="cg">
+<article class="cs c2"><span class="tag">Josh app · VerSe Innovations · 2023</span><h3>User growth and retention through a content point of view</h3>
+<dl><dt>Problem</dt><dd>Grow daily users and active creators in a crowded short-video market.</dd><dt>Move</dt><dd>Wrote the creative approach for growth and retention, tested audio, challenges and trend formats week by week, and reset targets from the data.</dd></dl>
+<div class="kpis"><span>+8% DAU</span><span>+12% daily active creators</span><span>+16% MoM video views</span></div>
+<div class="docs"><a class="ext" href="https://drive.google.com/open?id=1JQuIdkUrlTDMOrja7c17BwlP6p9F2COL">Creative approach deck, Feb 2023</a><a class="ext" href="https://drive.google.com/open?id=1v8hbF00RBN_p4Qmeotnt93DVWcWfoCNR">H1 review appendix</a></div></article>
+<article class="cs c1"><span class="tag">Josh app · VerSe Innovations</span><h3>Creator Pro: paying creators for real engagement</h3>
+<dl><dt>Problem</dt><dd>Creators had no clear reason to keep posting quality content.</dd><dt>Move</dt><dd>Launched Creator Pro, which scores every piece of UGC on organic engagement and rewards creators in Josh Diamonds, the in-app currency. Built the creator funnels, personas and journeys in Figma.</dd></dl>
+<div class="kpis"><span>10,000+ creators earning</span><span>₹50L+ paid monthly</span></div>
+<div class="docs"><a class="ext" href="https://sites.google.com/view/rahulsharamamat/projects/app-feature-creator-pro">Original launch page</a></div></article>
+<article class="cs c3"><span class="tag">Josh app · monetisation</span><h3>Content IPs and a feature launch that paid for itself</h3>
+<dl><dt>Problem</dt><dd>Turn creator reach into revenue without hurting the feed.</dd><dt>Move</dt><dd>Built content pillars and IPs that fed platform revenue, and the content plan for a revenue feature, including the platform's first influencer marketplace deal.</dd></dl>
+<div class="kpis"><span>₹1Cr added revenue</span><span>50%+ margins</span><span>₹1Cr marketplace deal</span></div>
+<div class="docs"><a class="ext" href="https://drive.google.com/open?id=1o0nT7oAGSB4xlsixsytXO2FgYcIBYHYi">Content and creator monthly review, May 2023</a></div></article>
+<article class="cs c4"><span class="tag">Josh app · lifecycle</span><h3>Notifications and newsletters creators open</h3>
+<dl><dt>Problem</dt><dd>Infrequent creators were drifting away.</dd><dt>Move</dt><dd>Daily notification planning with design and copy, creator buckets (move 5% of ~12k infrequent creators up, 2% of ~500 frequent ones to performers, in 60 days), and weekly Mailchimp newsletters to 30,000 original creators.</dd></dl>
+<div class="kpis"><span>Manual CTR 1% → 1.6%</span><span>Auto CTR 6.5% → 9%</span><span>32% open rate</span><span>20% CTA hits</span></div></article>
+<article class="cs c5"><span class="tag">OneIndia · VerSe Innovations</span><h3>Rebuilding video storytelling for YouTube</h3>
+<dl><dt>Problem</dt><dd>A news brand's video output was slow and not growing its channel.</dd><dt>Move</dt><dd>Rebuilt the YouTube strategy and production flow, led SEO content funnels and shipped 20+ landing pages with daily site updates.</dd></dl>
+<div class="kpis"><span>500K+ subscribers in 6 months</span><span>3 production hours saved a day</span></div>
+<div class="docs"><a href="#video">See the videos below</a></div></article>
+<article class="cs c6"><span class="tag">ValueLeaf ad-tech · B2B</span><h3>B2B content that helped Sales close</h3>
+<dl><dt>Problem</dt><dd>An ad-tech brand needed pipeline, not just followers.</dd><dt>Move</dt><dd>Owned LinkedIn, Instagram and Facebook; built case studies, testimonials, explainers and reels as sales-enablement content for LinkedIn and Meta campaigns.</dd></dl>
+<div class="kpis"><span>3.2x ROAS</span><span>28% lower CPL</span><span>+65% followers</span><span>20% more deals</span></div>
+<div class="docs"><a href="#decks">See the sales decks</a></div></article>
+</div>
+<div class="deckrow"><h3>Inside the Josh work</h3><p>Slides from the growth deck behind these case studies, and two of the weekly creator newsletters. Click any image to enlarge it.</p><div class="strip" id="urStrip"></div></div>
+<p class="quote">Growth is a system. Content is the fuel, automation is the engine, and every piece answers to a number.</p>
+</div></section>
+
+<style>
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,15em),1fr));gap:14px;margin-top:18px}
+.vc{text-decoration:none;display:flex;flex-direction:column;gap:6px}
+.vc .th{position:relative;border-radius:12px;overflow:hidden;background:var(--line)}
+.vc img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .3s}
+.vc:hover img{transform:scale(1.04)}
+.vc .th::after{content:"";position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:var(--coral) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='white'/%3E%3C/svg%3E") center/24px no-repeat}
+.vc b{font:700 15px Archivo}.vc span{font-size:13px;color:var(--mute)}
+.sub{font:700 20px Archivo;margin-top:34px}
+.vstats{display:flex;flex-wrap:wrap;gap:24px;margin-top:20px}
+.vstats b{display:block;font:900 36px/1 Archivo}.vstats span{font-size:14px;color:var(--mute)}
+</style>
+<section class="band" id="video"><div class="wrap">
+<h2>Video production, brief to final cut</h2>
+<p class="lede">Writer, producer, director and executor on B2C and B2B work across six organisations. Every card opens the video on YouTube.</p>
+<div class="vstats"><div><b>24+</b><span>TV commercials</span></div><div><b>24+</b><span>short films</span></div><div><b>1,000+</b><span>short video ads</span></div></div>
+<h3 class="sub">Brand films, TVCs and podcasts</h3>
+<div class="vgrid" id="vB2B"></div>
+<h3 class="sub">Short films, YouTube and Josh promotions</h3>
+<div class="vgrid" id="vB2C"></div>
+</div></section>
+
+<style>
+.lib{background:var(--card);border-block:1px solid var(--line)}
+.blk{margin-top:44px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px}
+.blk:first-of-type{margin-top:30px}
+.blk h3{font-size:24px;font-weight:900;margin-bottom:8px}.blk p{color:var(--mute);font-size:15px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px}
+.gal button{border:0;padding:0;border-radius:10px;overflow:hidden;background:var(--line);cursor:zoom-in;position:relative}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .3s}
+.gal button:hover img{transform:scale(1.05)}
+.gal.tall img{aspect-ratio:9/16}.gal.wide img{aspect-ratio:16/9}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px 8px 6px;font-size:12px;font-weight:600;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.75));text-align:left}
+.decks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:14px}
+.dk{text-decoration:none;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg);display:flex;flex-direction:column}
+.dk img{aspect-ratio:16/10;object-fit:cover;width:100%;border-bottom:1px solid var(--line);background:#fff}
+.dk div{padding:10px 12px}.dk b{font:700 15px Archivo;display:block}.dk span{font-size:13px;color:var(--mute)}
+.dk:hover{border-color:var(--blue)}
+.shh{font:700 17px Archivo;margin:0 0 12px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.shh span{font:500 13px Inter;color:var(--mute)}
+.shg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:12px;margin-bottom:26px}
+.sh{text-decoration:none;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg);display:flex;flex-direction:column}
+.sh:hover{border-color:#1e8e3e}
+.sh .pv{aspect-ratio:16/10;background:#fff;border-bottom:3px solid #1e8e3e;overflow:hidden}
+.sh .pv img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.sh div.t{padding:9px 11px;display:flex;gap:8px;align-items:center}
+.sh div.t::before{content:"";width:12px;height:14px;border-radius:2px;background:#1e8e3e;flex:none}
+.sh b{font:600 14px/1.3 Inter}
+.files{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.files a{font-size:14px;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 12px;text-decoration:none;min-height:40px;display:inline-flex;align-items:center;gap:6px}
+.files a::before{content:"";width:12px;height:14px;border-radius:2px;background:#1e8e3e;flex:none}
+.files a.sl::before{background:#f4b400}
+.files a:hover{border-color:var(--blue)}
+.arts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px}
+.art{text-decoration:none;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
+.art img{aspect-ratio:16/10;object-fit:cover;width:100%;object-position:top}
+.art .ph{aspect-ratio:16/10;display:grid;place-items:center;background:var(--blue);color:#fff;font:900 22px Archivo;padding:16px;text-align:center}
+.art div{padding:10px 12px}.art b{font:700 15px/1.3 Archivo;display:block}.art span{font-size:13px;color:var(--mute)}
+.art:hover{border-color:var(--blue)}
+.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px}
+.logos img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:12px;border:1px solid var(--line);padding:8px}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.brands span{border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:13px;font-weight:600;background:var(--bg)}
+@media(max-width:820px){.blk{grid-template-columns:1fr;gap:14px}}
+</style>
+<section class="band lib" id="library"><div class="wrap">
+<h2>Work library</h2>
+<p class="lede">The original pieces from my portfolio: decks, plans, creatives, articles and press. Click an image to enlarge it; links open the source file.</p>
+
+<div class="blk" id="decks"><div><h3>Sales and strategy decks</h3><p>Pitch decks I built for VerSe Innovations properties, and the review decks behind the Josh case studies.</p></div>
+<div class="decks" id="deckGrid"></div></div>
+
+<div class="blk sheets"><div><h3>Planning sheets</h3><p>17 working sheets: in-app impression planning sized to daily active users per app property, campaign ideas for user growth and retention, and festival operating plans for in-app challenges and social calendars. Each card opens the original Google sheet.</p></div>
+<div><h4 class="shh">Impression and campaign planning, Josh <span>4 sheets</span></h4><div class="shg" id="fPlan"></div>
+<h4 class="shh">Festival and challenge operating plans, 2019 to 2020 <span>13 sheets</span></h4><div class="shg" id="fOps"></div></div></div>
+
+<div class="blk"><div><h3>In-app challenges</h3><p>Trend and event-led UGC challenges that pulled creators onto the app: festivals, regions, audiences and in-jokes.</p></div>
+<div class="gal" id="gChal"></div></div>
+
+<div class="blk"><div><h3>Static ad creatives</h3><p>Ideation and design of image ads for apps and websites: in-app banners for Josh, and product creatives for B2B ad clients.</p></div>
+<div class="gal" id="gAds"></div></div>
+
+<div class="blk"><div><h3>PR stories</h3><p>A weekly publishing plan of creator stories that built Josh's name as a UGC platform, published on FilmiBeat.</p></div>
+<div class="arts" id="aPR"></div></div>
+
+<div class="blk"><div><h3>Community and creators</h3><p>A community of 5,000+ nano, micro, KOL and celebrity creators across Josh, Trell and TikTok, with city clubs and regional creator events.</p></div>
+<div class="gal" id="gCom"></div></div>
+
+<div class="blk"><div><h3>Product design in Figma</h3><p>App landing pages, badge flows and icons, profile frames and a new Discovery page for Josh.</p></div>
+<div class="gal wide" id="gFig"></div></div>
+
+<div class="blk"><div><h3>Articles and blogs</h3><p>Published writing in fintech, AI, SaaS and health.</p></div>
+<div class="arts" id="aBlog"></div></div>
+
+<div class="blk"><div><h3>Brands I have worked with</h3><p>Platforms, publishers and clients across my career.</p></div>
+<div><div class="logos" id="logos"></div>
+<div class="brands"><span>Dailyhunt</span><span>OneIndia</span><span>BoldSky</span><span>HCL</span><span>AppsForBharat · Sri Mandir</span><span>Renault Kwid India</span><span>Ujjivan Small Finance Bank</span><span>Prayag Polymers</span><span>Perfume Booth</span><span>MM Foam</span><span>Saroj International</span><span>Zet App</span><span>Hireonix AI</span><span>Informa Systems</span></div></div></div>
+</div></section>
+
+<style>
+.jobs{margin-top:28px}
+.job{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid var(--line)}
+.job .d{font:700 15px Archivo;white-space:nowrap}
+.job h3{font-size:19px}.job .co{color:var(--mute);font-size:14px;margin:4px 0 8px}
+.job p{margin:0;font-size:15px}
+@media(max-width:600px){.job{grid-template-columns:1fr;gap:4px}}
+</style>
+<section class="band" id="career"><div class="wrap">
+<h2>Career</h2>
+<div class="jobs" id="jobs"></div>
+</div></section>
+
+<style>
+.skb{background:var(--card);border-block:1px solid var(--line)}
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:30px}
+.sk h3{font-size:17px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:14px}
+.edu{display:grid;gap:12px}.edu div{border-left:3px solid var(--blue);padding-left:12px}
+.edu b{display:block;font:700 15px Archivo}.edu span{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.sk{grid-template-columns:1fr 1fr}}@media(max-width:600px){.sk{grid-template-columns:1fr}}
+</style>
+<section class="band skb" id="skills"><div class="wrap">
+<h2>Skills, tools and learning</h2>
+<div class="sk">
+<div><h3>What I do</h3><div class="chips"><span>Content strategy</span><span>GTM strategy</span><span>Editorial direction</span><span>Brand voice</span><span>SEO, AEO and GEO</span><span>Push, in-app and email</span><span>Creator and UGC programmes</span><span>Video production</span><span>Product marketing</span><span>Social media marketing</span><span>Data-led optimisation</span><span>Team and agency leadership</span></div>
+<h3 style="margin-top:22px">AI and automation</h3><div class="chips"><span>Claude Projects and agents</span><span>ChatGPT custom GPTs</span><span>Gemini</span><span>Perplexity</span><span>n8n</span><span>Magnific</span><span>Adobe Firefly</span><span>Midjourney</span><span>AI video</span></div></div>
+<div><h3>Tools</h3><div class="chips"><span>SEMrush</span><span>SurferSEO</span><span>BuzzSumo</span><span>WordPress</span><span>Google Analytics</span><span>Mixpanel</span><span>MoEngage</span><span>CleverTap</span><span>Power BI</span><span>Kissmetrics</span><span>HubSpot</span><span>Mailchimp</span><span>LeadSquared</span><span>LinkedIn Campaign Manager</span><span>Meta Ads Manager</span><span>Figma</span><span>Adobe Creative Suite</span><span>JIRA</span><span>Trello</span></div></div>
+<div><h3>Education</h3><div class="edu">
+<div><b>IIM Ahmedabad</b><span>Accelerated General Management Programme (AGMP), batch 12, 2023 to 2024</span></div>
+<div><b>Master of Journalism and Mass Communication</b><span>CCS University, 2018 to 2020</span></div>
+<div><b>PG Diploma, Film and TV Production</b><span>Delhi Press, CCS University, 2017 to 2018</span></div>
+<div><b>B.Sc. Journalism and Mass Communication</b><span>IMS Noida, CCS University, 2010 to 2013</span></div></div>
+<h3 style="margin-top:22px">Certifications</h3><div class="edu">
+<div><b>Adobe, 2026</b><span>Generative AI Content Creation · Design and Refine Creative Work with AI · Multichannel Content Marketing</span></div>
+<div><b>Google, 2025</b><span>AI Essentials · Prompting Essentials</span></div>
+<div><b>Coursera, 2026</b><span>Product Marketing Using G Suite</span></div></div></div>
+</div>
+</div></section>
+
+<style>
+.contact{background:var(--coral);color:#fff}
+.contact h2{font-size:clamp(36px,6vw,72px);max-width:16ch}
+.ct{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.ct a{background:#fff;color:#0D1117;text-decoration:none;border-radius:999px;padding:12px 20px;font:700 16px Archivo;min-height:44px}
+.ct a:hover{background:var(--lime)}
+.ct button{background:transparent;border:2px solid #fff;color:#fff;border-radius:999px;padding:12px 20px;font:700 16px Archivo;cursor:pointer;min-height:44px}
+.ct button:focus-visible,.ct a:focus-visible,.gal button:focus-visible,.strip button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.fine{margin-top:22px;font-size:14px;opacity:.92}
+footer{padding:20px max(5vw,16px);font-size:13px;color:var(--mute);text-align:center}
+.lb{position:fixed;inset:0;z-index:20;background:rgba(8,10,14,.92);display:none;align-items:center;justify-content:center;padding:56px 16px 24px}
+.lb.on{display:flex}
+.lb img{max-width:min(1200px,100%);max-height:100%;object-fit:contain;border-radius:8px}
+.lb button{position:absolute;border:0;background:#fff;color:#0D1117;border-radius:999px;width:44px;height:44px;font:700 20px Archivo;cursor:pointer}
+.lb .x{top:12px;right:12px}.lb .pv{left:12px;top:50%}.lb .nx{right:12px;top:50%}
+.lb p{position:absolute;bottom:4px;left:0;right:0;text-align:center;color:#ddd;font-size:14px;margin:0}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+<h2>Let's build your next AI-powered growth engine.</h2>
+<p style="margin-top:16px;font-size:18px;max-width:56ch">Open to senior roles in AI-led growth, content marketing and marketing automation, in India and abroad. Available to join immediately.</p>
+<div class="ct"><a class="ext" href="https://www.linkedin.com/in/rahulsharmamat">LinkedIn</a><a href="mailto:rahulflexysharma@gmail.com">Email me</a><button id="copy" type="button">Copy email</button></div>
+<p class="fine">rahulflexysharma@gmail.com · linkedin.com/in/rahulsharmamat</p>
+</div></section>
+<footer>Rahul Sharma · AI automation, growth marketing and content</footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button class="x" type="button" aria-label="Close">×</button><button class="pv" type="button" aria-label="Previous">‹</button><img id="lbImg" alt=""><button class="nx" type="button" aria-label="Next">›</button><p id="lbCap"></p></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+
+
+const IC={li:'<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v6M8 7.5v.01M12 17v-6M12 13.5a2.5 2.5 0 0 1 5 0V17"/>',doc:'<path d="M6 3h9l3 3v15H6z"/><path d="M9 10h6M9 14h6M9 18h3"/>',share:'<circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.8l7.4-4.4M8.3 13.2l7.4 4.4"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/>',pin:'<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',chat:'<path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8 10h8M8 13h5"/>',video:'<rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10.5l5-3v9l-5-3z"/>',spark:'<path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/><path d="M19 3v4M17 5h4"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',web:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01M7 13h6M7 16h10"/>',flow:'<circle cx="5" cy="12" r="2.3"/><circle cx="12" cy="5.5" r="2.3"/><circle cx="12" cy="18.5" r="2.3"/><circle cx="19" cy="12" r="2.3"/><path d="M7 10.8l3-3.8M7 13.2l3 3.8M14 7l3 3.8M14 17l3-3.8"/>',list:'<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/>',wand:'<path d="M4 20L15 9"/><path d="M15 9l2-2 1 1-2 2z"/><path d="M18 2v3M16.5 3.5h3M21 9v2M20 10h2M10 3v2M9 4h2"/>',img:'<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9" r="1.6"/><path d="M3 17l5-5 4 4 3-3 6 6"/>',plus:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 8v7M8.5 11.5h7"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>'};
+const KC=['#C9F227','#FF4D3D','#2B4BFF','#7B3FF2','#FFB020','#2ec4b6'];
+const ico=(k,c)=>`<div class="ico" style="--k:${c}"><svg viewBox="0 0 24 24">${IC[k]}</svg></div>`;
+const AU=[
+['LinkedIn daily autopilot',1,'Publishes my LinkedIn calendar every day. Single images go through the LinkedIn node; carousels upload each slide through LinkedIn\'s REST API. One post a day, dedupe, retry caps and a full log.',['Google Drive','n8n','LinkedIn REST API','Data table log'],'https://github.com/rahulsharmamat/n8n-marketing-automations'],
+['Blog engine that publishes itself',1,'My agency site writes, checks and publishes a post every morning: Markdown or Google Doc import, pre-flight checks for banners and links, a 06:00 GitHub Action deploy and a daily analytics snapshot.',['Claude','GitHub Actions','Vercel','Search Console'],'https://github.com/rahulsharmamat/Instant_Production'],
+['Blog to LinkedIn company pages',2,'Every new article on two company blogs becomes a LinkedIn company-page post with a caption, one FAQ, hashtags and the banner.',['Blog API','Gemini','n8n','LinkedIn'],''],
+['Global B2B outreach engines',30,'Employer outreach in 9 markets from live job ads, with the email written in the ad\'s own language; university and investor outreach across 15 more markets. An opt-out watcher, bounce clean-up and a Google Sheets sync keep the lists clean.',['Jooble · JSearch · EURES','Apollo','Gemini + Groq','Outlook','Sheets'],'https://github.com/rahulsharmamat/n8n-marketing-automations'],
+['Nordic lead finder',9,'Finds and scores B2B leads straight from the official company registers of Sweden, Norway, Denmark and Finland, plus local search. Writes a lead sheet, a walk-in visit list and Gmail drafts.',['SCB · Brønnøysund · CVR · PRH','Brave Search','Gemini','Sheets + Gmail'],''],
+['Daily authority pack',2,'Every evening it emails me ready-to-post Reddit replies, Quora answers and X posts, and a morning digest ranks Reddit threads worth answering with a draft reply in my voice.',['F5Bot alerts','Gemini','Gmail'],''],
+['AI video autoposter',0,'A daily AI video concept becomes a Veo 3 prompt, a rendered video and posts on 9 social platforms.',['GPT-4.1 agents','Veo 3','Blotato','Sheets'],'https://github.com/rahulsharmamat/n8n-marketing-automations'],
+['AI video production pipeline',1,'Built for my content team: research, scripts and prompt libraries in Claude, visuals through a Claude and Magnific integration, then multi-stage QC. 2,000+ videos in about 12 months.',['Claude Projects','Magnific','AI video','QC'],''],
+['Artist emails and weekly newsletter',2,'Welcome emails, profile edit links and a Monday newsletter that sends each artist the week\'s posts for their field.',['Site API','n8n','Email'],'']];
+const AUI=['li','doc','share','globe','pin','chat','video','spark','mail'];
+$('autoGrid').innerHTML=AU.map(([t,l,d,f,u],i)=>`<article class="ac" style="--k:${KC[i%6]}"><div class="top2">${ico(AUI[i],KC[i%6])}<div class="meta"><span class="live${l?'':' off'}">${l?(l>1?l+' workflows live':'Live'):'Template'}</span><span class="n">${String(i+1).padStart(2,'0')}</span></div></div><h3>${t}</h3><p>${d}</p><div class="flow">${f.map(x=>`<span>${x}</span>`).join('<i>→</i>')}</div>${u?`<a class="more ext" href="${u}">See the code</a>`:''}</article>`).join('');
+const RP=[['Instant_Production','My agency\'s website and self-publishing blog engine, with a custom admin and analytics history','React · Vite · GitHub Actions'],['n8n-marketing-automations','Production n8n workflows with diagrams, setup steps and the reasoning behind each design','n8n · JavaScript'],['claude-skills-for-marketers','Seven Claude skills: campaign briefs, LinkedIn voice, repurposing, SEO briefs, UTM hygiene, India ad compliance, daily blog autopilot','Claude skills · Python'],['awesome-ai-marketing','My curated list of AI tools for marketers, with a weekly AI Tools Momentum Index built by a GitHub Action','Curated list · GitHub Actions'],['omineditor','Omni Video Director: drop in a clip and AI adds graphics and effects where you point','Claude Code · ffmpeg · Gemini'],['hireonix-blog-banners','The AI-generated banner library behind 200+ blog posts','Image pipeline'],['KhushiLifeHospital','A hospital website front end for a client in Noida','React · Vite'],['RahulSharmaMat','My GitHub profile: what I build and what is coming next','Profile']];
+const RPI=['web','flow','spark','list','wand','img','plus','user'];
+$('repoGrid').innerHTML=RP.map(([n,d,t],i)=>`<a class="rp" style="--k:${KC[(i+2)%6]}" href="https://github.com/rahulsharmamat/${n}">${ico(RPI[i],KC[(i+2)%6])}<div class="rb"><b>${n}</b><span>${d}</span><em>${t}</em></div></a>`).join('');
+const BR={Shapermen:['#1b1b1b','#5b5b5b',"Men's fashion"],Philips:['#0b5ed7','#4aa3ff','Grooming tech'],"Domino's":['#006491','#e31837','Food'],Allmen:['#2d2d2d','#b08d57',"Men's grooming"],Sanfe:['#c2255c','#ff8fab','Skincare'],DMOdot:['#283593','#5c6bc0','Innerwear'],XYXX:['#111111','#ff4d3d','Fashion'],'Rise for Men':['#4a2c1a','#c98b4b','Grooming'],'Jovees Herbal':['#2e7d32','#8bc34a','Skincare'],Bellavita:['#5e2750','#c77dab','Beauty'],Beardo:['#1a1a1a','#b8860b','Beard care'],Airbnb:['#e31c5f','#ff7a59','Travel'],Poptein:['#e65100','#ffb300','Snacks']};
+$('bwall').innerHTML=Object.keys(BR).map(b=>`<span style="background:${BR[b][0]};color:#fff">${b}</span>`).join('');
+const RA=[['Shapermen','DYhS51oTJYC','One for every size'],['Philips','DXELwSpEQ-w','OneBlade'],["Domino's",'DXUAQjyk2Tt','Garmi itni hai…'],['Allmen','DXxT8vPzzhi','Instant budhapa reversed'],['Sanfe','DYPX7-Yz5R5','Remove tanning'],['DMOdot','DaQB23GTBi5','I found my comfort'],['XYXX','DdWSOInTGFx','The most underrated fit hack'],['XYXX','DfXFnt7PIMK','Festive fits, made better'],['Rise for Men','Df_mmGkArKu','Wedding season, every photo'],['Rise for Men','Dasbm-tz2TT','Safed daadhi aur baal'],['Jovees Herbal','DcD4AGKTz6Y','Tanning ko karo bye'],['Bellavita','Dbfz9vaTDPF','Reverse your age for ₹399'],['Beardo','DemH3eDTpyQ','Bas do patch'],['Beardo','Db3Du4SghCH','Not magic, Black Magic'],['Beardo','DbvSjSoz_eJ','Your beard finally fills in'],['Airbnb','DdrjZqozJSO','An absolute artistic pad']];
+const RB=[['Rise for Men','Dgg6doPNrj6','Indian marriage, honestly'],['Rise for Men','Deeb9W6gbzH','Jump in, touch up, own it'],['Rise for Men','DdY6XFWAl0k','First impressions matter'],['Rise for Men','DcgJ6GPqAm7','The ones you learned from'],['Poptein','DgfX9QZBC0i','Walked past a gym'],['Poptein','DgaJQBhh4kz','Tried it on Tuesday'],['Poptein','DgNZZVWTDrb','My new trainer'],['Poptein','DeWxDjYhuce','New LinkedIn title']];
+const reel=a=>a.map(([b,id,c])=>`<a class="reel" style="--a:${BR[b][0]};--b:${BR[b][1]};--img:url(img/ig_${id}.webp)" href="https://www.instagram.com/p/${id}/"><span class="cat">${BR[b][2]}</span><span class="pl"></span><div><b>${b}</b><small>${c}</small><em class="ext">Watch on Instagram</em></div></a>`).join('');
+$('reelsA').innerHTML=reel(RA);$('reelsB').innerHTML=reel(RB);
+
+const IPA=[["in-house-team-agency-creative-volume-split", "Keep your ad account. We'll run the creative volume", "P"], ["dentsu-india-ad-growth-cut-6-percent-2027", "India's ad growth cut to 6%. Where the money still goes", "P"], ["free-agency-pilot-scope-paid-one", "A free agency pilot tells you nothing. Scope a paid one", "P"], ["founder-videos-nobody-finishes-first-30-seconds", "Founder videos nobody finishes? Fix the first 30 seconds", "C"], ["website-performance-budget-lcp-mid-range-android", "Our website quotes include a speed budget. Here's why", "P"], ["instagram-india-recommendations-reset-brand-reach", "Instagram's India reset decides who sees your Reels", "C"], ["ai-overviews-cut-clicks-get-cited-fix", "AI Overviews cut top clicks 58%. Get cited instead", "C"], ["copyright-act-agency-work-ownership-handover", "Paid for the ad? The Copyright Act may not agree", "C"], ["one-shoot-day-forty-edits-shot-list", "One shoot day, three ads? Plan the shot list for forty", "C"], ["agency-reporting-enquiries-cac-not-roas", "Why our reports lead with enquiries, not ROAS", "P"], ["instagram-content-protection-brand-allow-list-reposts", "Instagram's repost blocker: get your brand allow-listed", "I"], ["fssai-analogue-paneer-draft-dairy-logo-menu-copy", "Analogue paneer can't be 'paneer'. Fix your menus first", "C"], ["festive-2026-mass-d2c-acquisition-cost-per-rupee", "Mass D2C paid up to 24% more per rupee sold this festive", "P"], ["platforms-wont-auto-label-uploaded-ai-ads", "Platforms won't auto-label the AI ads you upload", "A"], ["cdsco-glp1-surrogate-ads-influencer-awareness-reels", "CDSCO's GLP-1 ad ban covers your 'awareness' reels", "I"], ["rbi-dma-definition-lead-gen-agency-public-list-2027", "Is your lead-gen agency a DMA under RBI's new rules?", "P"], ["ccpa-narayana-jee-ads-space-constraint-defence", "Narayana's 'no space' defence failed. Online has none", "C"], ["kerala-hc-mohanlal-endorser-nexus-creator-due-diligence", "Kerala HC cleared Mohanlal. Creators still need proof", "I"], ["ccpa-walkie-talkie-listings-licence-disclosure", "No licence line, no listing: CCPA's walkie-talkie orders", "P"], ["coming-soon-teaser-pre-registration-bihar-rera", "A 'Coming Soon' teaser is a RERA ad, Bihar rules", "P"], ["auto-dub-hindi-english-disclaimer-asci", "Auto-dub speaks Hindi, your disclaimer stays English", "A"], ["cdsco-fatx-website-claims-label-mismatch", "CDSCO cancelled FatX over its website, not its label", "C"], ["ccpa-draft-pesky-communications-brand-liability", "CCPA's draft makes the brand liable for the sender", "C"], ["google-ads-government-documents-india-exclusion-application", "Google's India exemption still needs an application", "P"], ["asci-nutraceutical-sweep-creator-supplement-claims-2026", "ASCI's supplement sweep: 60 of 60 ads failed", "I"], ["ccpa-testimonials-baby-milestone-claims", "Testimonials don't back a milestone claim, CCPA says", "C"], ["dpdp-13-november-consent-manager-not-marketer-deadline", "DPDP's 13 November date is not your deadline", "P"], ["ai-ad-upload-declaration-sgi-rules-india", "Your AI ad now needs a declaration at upload", "A"], ["100-percent-claims-ccpa-fssai-proof-file", "100% claims now need a proof file behind them", "C"], ["asci-black-friday-creator-posts-sale-brief", "90% of Black Friday creator posts broke ASCI rules", "I"], ["ctv-festive-fraud-verified-reach-india-2026", "Festive CTV Spend Is Up 6x. Verify the Reach.", "P"], ["asci-ai-label-six-cases-december-2026", "Most AI ads need no ASCI label. Six kinds do", "A"], ["asci-placement-claims-denominator-edtech", "A placement number needs a denominator under ASCI", "C"], ["rbi-dla-directory-not-approval-loan-app-ads", "Listed on RBI's DLA directory is not RBI approval", "P"], ["sebi-final-ad-code-finfluencer-approval-2027", "SEBI's final ad code rewrites finfluencer deals", "I"], ["nmc-ai-promo-ban-agency-doctor-liability", "NMC bans AI promos, and agencies can't shield doctors", "C"], ["meta-oct-30-ad-terms-ai-creative-india", "Meta's 30 October terms make AI creative your liability", "A"], ["asci-health-finance-creator-credentials-line", "Health and finance creators need a credentials line", "I"], ["marketplace-sponsored-listing-ranking-rule-2027", "Marketplace ads must look like ads from 1 January 2027", "P"], ["coaching-ranker-ads-ccpa-motion-clc", "A ranker's photo in your ad needs three disclosures", "C"], ["rbi-nbfc-consent-default-no-marketing-flows", "RBI's consent default is No. Audit your NBFC forms", "P"], ["asci-summer-claims-review-sunscreen-detan", "39 of 40 summer ads failed ASCI. Sunscreen led", "C"], ["google-ads-ai-label-sgi-gap", "Your Google AI ad label doesn't satisfy India's SGI rule", "A"], ["maharera-ad-font-size-fine", "MahaRERA's ad fines are about font size, not QR codes", "C"], ["dtab-schedule-h-drug-ad-sanction", "The government isn't banning drug ads. It's licensing them", "C"], ["youtube-affiliate-campaign-bonus-asci-disclosure", "A YouTube affiliate bonus is a brand deal in India", "I"], ["quick-commerce-ads-dark-store-stock", "Your Blinkit ad only runs where the stock is", "P"], ["youtube-alcohol-personalisation-india-excluded", "Google opened alcohol targeting. India is not on it", "P"], ["irdai-awareness-spend-unlicensed-commission", "Awareness spend to an unlicensed partner is commission", "C"], ["dpdp-child-retargeting-ban-edtech", "Parental consent does not unlock retargeting a teen", "P"], ["cdsco-cosmetic-treatment-claims-2026", "A cosmetic ad that says \"treats\" is now a drug ad", "C"], ["hindi-master-youtube-auto-dubbing", "A Hindi master auto-dubs into just two languages", "A"], ["prog-act-section-6-endorser-liability", "Section 6 catches the endorser, not the platform", "I"], ["trai-140-1600-outbound-lead-calls", "Your follow-up call now lives on 140, not 1600", "P"], ["discount-claim-prior-price-rule-2027", "A 70% off claim now needs 30 days of price history", "P"], ["tnrera-ad-penalty-floor-2026", "A missing QR code now costs ₹2 lakh in Tamil Nadu", "C"], ["ad-tag-duration-placement-asci", "Your #Ad tag fails on duration, not wording", "I"], ["veo-watermark-vs-india-label", "Veo's watermark is not the label India wants", "A"], ["google-ads-online-pharmacy-india-2026", "Google opened pharmacy ads in India, not drug ads", "P"], ["ugc-edtech-franchise-degree-ads", "A university name in your ad is not approval", "P"], ["whatsapp-service-message-pricing-october-2026", "WhatsApp's free reply window closes on 1 October", "C"], ["sebi-ad-code-finfluencer-celebrity", "SEBI's ad code makes 5 lakh followers a celebrity", "I"], ["fssai-wellness-claim-copy-2026", "The wellness claims FSSAI already told you to drop", "P"], ["ai-likeness-injunctions-india-2026", "Eight AI likeness injunctions in eight months", "A"], ["coo-filter-ecommerce-listings-2026", "Country of origin is now a filter, not a label", "C"], ["asci-influencer-violations-fy26", "Only 2.7% of influencer ads survive ASCI review", "I"], ["loan-aggregator-digital-view-rbi", "Loan apps now have to show rival offers", "P"], ["ccpa-dark-patterns-checkout-copy", "The checkout copy that cost PhysicsWallah Rs 5 lakh", "C"], ["dpdp-consent-first-party-data", "The consent deadline that resets your audiences", "P"], ["influencer-barter-tds-gst", "The tax bill hiding in your barter deals", "I"], ["ai-video-ad-labelling-india", "AI video ads in India now need a label", "A"], ["rera-real-estate-ad-rules-2026", "What a real estate ad can actually show now", "C"], ["nmc-safe-content-for-doctors", "What a doctor in India can actually publish", "C"], ["fintech-cac-india", "Why fintech CAC keeps climbing in India", "P"], ["d2c-unit-economics-2026", "What is left of a D2C rupee in 2026", "P"], ["coaching-ad-claims-ccpa", "The coaching ad claims that now carry a penalty", "C"], ["beauty-influencer-disclosure", "92% of beauty influencer ads needed changing", "I"], ["ai-video-actually-worth-it", "When AI video is actually worth it (and when it is not)", "A"], ["content-pillars-that-work", "Content pillars are not categories", "C"], ["creative-testing-loop", "Why your ads stopped working: creative fatigue", "P"], ["influencer-content-into-paid", "The influencer mistake that wastes the whole budget", "I"]];
+const cat={P:'Performance',C:'Content',I:'Influencer',A:'AI video'};
+const ipF=['ai-overviews-cut-clicks-get-cited-fix','founder-videos-nobody-finishes-first-30-seconds','ai-video-actually-worth-it','fintech-cac-india'];
+$('ipFeat').innerHTML=ipF.map(s=>{const p=IPA.find(x=>x[0]===s);return `<a class="ar" href="https://instantproduction.in/blog/${s}"><img loading="lazy" src="img/ip_${s}.webp" alt=""><b>${p[1]}</b></a>`}).join('');
+$('ipAll').innerHTML=IPA.map(([s,t,c])=>`<a href="https://instantproduction.in/blog/${s}"><span>${t}</span><small>${cat[c]}</small></a>`).join('');
+const HX=[['what-ai-candidate-ranking-actually-does-602c00','AI Candidate Ranking: What It Actually Does and Cannot Do'],['bias-in-ai-screening-5617cd','Bias in AI Recruitment: What Screening Software Really Moves'],['when-not-to-automate-a-hiring-step-64f004','What to Automate in Recruitment, and Five Steps to Leave Alone'],['turning-an-audience-into-a-mentorship-business-8f7f9c','How to Monetise a LinkedIn Audience: The Honest Sequence'],['screening-500-applications-with-two-people-640477','How to Screen 500 Applications With a Two-Person HR Team'],['the-placement-cell-spreadsheet-problem-56b666','Placement Cell Management: Why the Spreadsheet Always Breaks'],['generating-role-specific-skill-tests-706a09','Role-Specific Skill Assessment Tests That Predict Performance'],['best-campus-placement-software-india-2027','5 Best Campus Placement Software for Indian Colleges in 2027'],['proctoring-without-treating-candidates-like-suspects-34d273','Online Proctoring and Candidate Experience: Getting It Right'],['should-you-ban-ai-in-job-applications-e7f0a9','Should Candidates Use AI in Job Applications? Our Answer'],['ai-assisted-cheating-in-online-tests-e873b7','AI Cheating in Online Assessments Is a Test Design Problem'],['how-to-tell-if-a-resume-was-written-by-ai-7d5c7f','AI Written Resume Detection: What Actually Works in Hiring'],['best-ai-interviewer-software-india-2027','Top 5 AI Interviewers for Hiring in India in 2027'],['best-ai-resume-builders-india-2027','10 Best AI Resume Builders in India in 2027'],['reviewing-an-ai-scored-interview-0df617','Reviewing AI Interview Scores: A Protocol for Hiring Teams'],['structured-vs-unstructured-interviews-161ac1','Structured Interview Process: Why Free-Flowing Chats Fail'],['writing-a-jd-an-ai-can-match-against-8eb242','How to Write a Job Description for AI Screening That Ranks'],['why-the-middle-sixty-percent-go-unplaced-92dc94','Why Students Do Not Get Placed: The Batch\'s Invisible Middle'],['how-placement-outcomes-are-weighted-in-nirf-rankings-8f56c7','NIRF Ranking Placement Weightage: Where Your Data Counts'],['the-rise-of-autonomous-hiring-agents-and-how-they-will-transform-campus-placements','The Rise of Autonomous Hiring Agents and Campus Placements']];
+$('hxFeat').innerHTML=HX.slice(0,4).map(([s,t])=>`<a class="ar" href="https://hireonixai.com/blogs/${s}"><img loading="lazy" src="img/hx_${s.replace(/-[0-9a-f]{6}$/,'')}.webp" alt=""><b>${t}</b></a>`).join('');
+$('hxAll').innerHTML=HX.slice(4).map(([s,t])=>`<a href="https://hireonixai.com/blogs/${s}"><span>${t}</span></a>`).join('')+'<a href="https://hireonixai.com/blogs"><span>All 74 articles on the Hireonix AI blog ↗</span></a>';
+const C=['#0D1117','#7B3FF2','#FF4D3D','#0d7680','#FFB020','#2B4BFF','#3d8b37'];
+const T=[
+{n:'IBM India',r:'Media Analyst',s:2013.5,e:2014.5},
+{n:'HCL Technologies',r:'Social media, AT&T',s:2014.5,e:2018.5},
+{n:'Alibaba UC Browser',r:'via TCS',s:2018.5,e:2020.3},
+{n:'ByteDance',r:'TikTok',s:2020.3,e:2021.2},
+{n:'Trell',r:'Social commerce',s:2021.2,e:2022.1},
+{n:'VerSe Innovations',r:'Josh, Dailyhunt, OneIndia',s:2022.1,e:2025.85},
+{n:'AppsForBharat',r:'Sri Mandir',s:2025.85,e:2026.95,now:1}];
+const A=2013.5,B=2026.95,p=v=>(v-A)/(B-A)*100;
+$('track').innerHTML=T.map((t,i)=>`<a class="seg" href="#e${i}" style="left:${p(t.s)}%;width:${p(t.e)-p(t.s)}%;background:${C[i]}">${(t.e-t.s)>1.5?t.n:''}</a>`).join('');
+$('labs').innerHTML=T.map((t,i)=>`<div class="lab${i%2?' low':''}" style="left:${Math.min(p(t.s),86)}%"><b>${t.n}</b><span>${t.r}</span></div>`).join('');
+$('yrs').innerHTML=[2014,2016,2018,2020,2022,2024,2026].map(y=>`<span>${y}</span>`).join('');
+$('tlList').innerHTML=T.map((t,i)=>[t,i]).reverse().map(([t,i])=>`<a href="#e${i}"><i style="background:${C[i]}"></i><span><b>${t.n}</b> · ${t.r}</span><em>${Math.floor(t.s)}${t.now?'–now':'–'+Math.floor(t.e)}</em></a>`).join('');
+
+const E=[
+[5,'2022 – 2025','VerSe Innovations','Content Strategy Manager · Josh, Dailyhunt, OneIndia, ValueLeaf',['Content strategy across in-app, push, blogs, social, PR and email for Josh and Dailyhunt','Launched Creator Pro; built content IPs and the first influencer marketplace deal','Rebuilt OneIndia video; B2B content for ValueLeaf; pitch decks for 5 properties'],['+8% DAU','+12% creators','500K+ subs','3.2x ROAS']],
+[3,'2020 – 2021','ByteDance · TikTok','Senior Content Operations Specialist',['Content curation, quality standards and trend-led feed recommendations for millions of daily users','Data-led notification strategy with Product and Data Science'],['12% CTR and retention lift']],
+[2,'2018 – 2020','Alibaba UC Browser','Content Operations Specialist, Entertainment · via TCS',['Ran video and online content operations for the Entertainment vertical across South and Southeast Asia','Content planning, curation, community and social; supported the Qualcomm (US) account'],['9% MoM growth']],
+[4,'2021 – 2022','Trell','Content Strategist, Social Commerce',['Built a creator community from the ground up','Creator-led UGC, influencer and short-video campaigns for live social commerce'],['Higher GMV and conversion']],
+[6,'Nov 2025 – now','AppsForBharat','Senior Content Strategy Manager · Sri Mandir',['Content strategy for 4 apps and websites; website content and AI search (GEO/AEO)','Leads 6 FTEs, 12 freelancers and 2 agencies; AI production pipeline with multi-stage QC'],['2,000+ AI videos in ~12 months']],
+[1,'2014 – 2018','HCL Technologies','Social Media Analyst, Digital Content Executive',['B2B blogs and email programmes for AT&T (US)','Cross-platform social performance analysis and weekly reports to leadership'],['4 years on a US enterprise account']],
+[0,'2013 – 2014','IBM India','Media Analyst',['Social listening, sentiment and media monitoring','Dashboards, email communications and C-suite newsletters'],['Media intelligence']]];
+$('emp').innerHTML=E.map(e=>`<article class="ec" id="e${e[0]}" style="--c:${C[e[0]]}"><span class="yr">${e[1]}</span><h3>${e[2]}</h3><div class="rl">${e[3]}</div><ul>${e[4].map(x=>`<li>${x}</li>`).join('')}</ul><div class="big">${e[5].map(x=>`<span>${x}</span>`).join('')}</div></article>`).join('');
+
+const lbList=[];let lbI=0;
+const thumb=(arr,cls)=>arr.map(([f,c])=>{lbList.push([f,c||'']);const k=lbList.length-1;return `<button type="button" data-k="${k}" aria-label="Enlarge ${c||'image'}"><img loading="lazy" src="img/${f}.webp" alt="${c||''}">${cls&&c?`<figcaption>${c}</figcaption>`:''}</button>`}).join('');
+$('urStrip').innerHTML=thumb([['s093','U&R creative analysis'],['s096','Impact on data, Feb weeks 3 and 4'],['s097','All metrics, challenges'],['s098','Creative learnings'],['s100','Top UGC in challenges'],['s101','Creative approach, Feb: audio'],['s102','Early data reads'],['s103','New data targets for March'],['s077','Weekly creator newsletter'],['s078','Trend of the week newsletter']]);
+$('gChal').innerHTML=thumb([['s063','Travel vlog challenge'],['s064','Singles on Valentine\'s Day'],['s065','Ram Navami'],['s066','April Fool\'s tongue twister'],['s068','North region: Chai Lover'],['s056','Real Reviews challenge'],['s059','Josh Music Fest'],['s060','Yoga Day'],['s061','Eid challenge'],['s062','Super Dad challenge']],1);
+$('gAds').innerHTML=thumb(['015','016','019','021','022','023','024','025','027','028','029','030','031','032','034','035','037','038','039','041','043','045','046','047','048','049','050','051','052','053','055'].map(n=>['s'+n,'Ad creative']));
+$('gCom').innerHTML=thumb([['s079','Josh City Club'],['s080','South Super Party'],['s082','Lights Camera Josh'],['s083','Jam with Josh'],['s084','Creator roster'],['s085','Creator roster']],1);
+$('gFig').innerHTML=thumb([['s088','Badge icons'],['s089','New Discovery page']],1);
+$('logos').innerHTML=[['s001','Josh'],['s002','Trell'],['s003','TikTok'],['s004','UC Browser'],['s008','ValueLeaf'],['s010','IBM'],['s011','TCS'],['s012','FilmiBeat'],['s013','GoodReturns'],['s014','GizBot']].map(([f,n])=>`<img loading="lazy" src="img/${f}.webp" alt="${n}" title="${n}">`).join('');
+
+const D=[['1VvjBnHTN9UAMPi_vKWGgjEbSMIX_9zb0','OneIndia','Sales pitch deck'],['1e7Y552uk0VykzKptrr7j2hQU5Jpz1eys','Josh','Sales pitch deck'],['1Le85ump3ofCk2PFkPBroWBSU0xCGlFH3','FilmiBeat Movies','Sales pitch deck'],['1q7Bsm-IyA_0WzHxJWR7PLxCL_glZ-XiP','BoldSky Recipes','Sales pitch deck'],['1vr_GG9nmEIhFjquwJCaXXSTFYceYxfjn','GoodReturns Personal Finance','Sales pitch deck'],['1JQuIdkUrlTDMOrja7c17BwlP6p9F2COL','Creative approach for U&R','Strategy deck, Feb 2023'],['1v8hbF00RBN_p4Qmeotnt93DVWcWfoCNR','H1 review appendix','Creator and content review'],['1o0nT7oAGSB4xlsixsytXO2FgYcIBYHYi','Monthly review, May 2023','Creator and content review']];
+$('deckGrid').innerHTML=D.map(([id,n,t])=>`<a class="dk" href="https://drive.google.com/open?id=${id}"><img loading="lazy" src="img/dr_${id}.webp" alt="${n} deck cover"><div><b class="ext">${n}</b><span>${t}</span></div></a>`).join('');
+const F=arr=>arr.map(([id,n])=>`<a class="sh" href="https://drive.google.com/open?id=${id}"><div class="pv"><img loading="lazy" src="img/dr_${id}.webp" alt="${n} sheet preview"></div><div class="t"><b class="ext">${n}</b></div></a>`).join('');
+$('fPlan').innerHTML=F([['165spCs1Vv___9HAGng0spcnFZyquJkP7','Campaign ideas for U&R'],['1Pu-MrC3yo8Ek45vl9vHGAb_d3_Aq-G2g','Feb impression planning'],['1BUYb9P_MXofsd-BP2nxH6JDXxNpbN0zW','Dec impression planning'],['1xefKXqzrDHi9S-paPr_8sFu4TlEeVKxO','Dec 2022 campaign sheet']]);
+$('fOps').innerHTML=F([['1cMXjgqDDVNj3oUix_KqwzbIypwFkkm7BUTuxiee0IwY','Valentine\'s Week 2020 calendar'],['1ZHD9ssjlUtP7griXgn1h5AJKrOc_7beQWD1wcZ-bEwg','New Year 2019'],['1bI3_zqo1X-5iDrn1uyYmGdDxfauuT2zjMNUuhnHFG2E','Janmashtami 2019'],['1PHG7daHpijzv3laoxGYMy64fnk5QeeU6uhT0Rzz-Gx0','Gandhi Jayanti 2019'],['1Tj8qNRFdrg0eBROpR-MfuL60FTqkW2U0499tlKlzTDM','Navratri 2019'],['1GEYy-foPlgjEeIOOkdeLraFusKrPDGss08AeggwrxLI','Durga Puja 2019'],['1C5sqoVEEcEIbmul6lCXvTHkP9VSOCckGlKd934aa9Ko','Dussehra 2019'],['1pHdg0N8TfeT_92zcFmdLdSbOIGAqzn1ck3RY7Jcz8eI','Diwali 2019'],['1VGI-cbFQ4rYrCVUodKbuV7ag4DSOMDzylKSEWxDzP1Q','Children\'s Day 2019'],['15hC2UrQ4mAzbrm_XNJNQCG5KDUeJG6NXWaQ6t6bpZPU','Guru Nanak Jayanti 2019'],['1xXhLB-mVxs4jmM58-FK730ZoaX3-DD3KlfshWRtFMaM','Christmas 2019'],['1Omf9QJqiXshRc4uPuufkaw8hkfP6yzhMAuiSWgWSRbo','Lohri 2020'],['1lXVJeM03wKQX7kvfuSWpbpqN4EM_J5M3YCwSCCD4DJw','Makar Sankranti 2020']]);
+
+const fb='https://www.filmibeat.com/bollywood/viral/2024/';
+const PR=[[fb+'how-a-90-s-tv-show-inspired-a-video-creator-from-uttar-pradesh-402825.html','s073','How a 90s TV show inspired a video creator from Uttar Pradesh'],[fb+'aspiring-haryanvi-actress-finds-inspiration-in-her-own-family-s-love-404153.html','s074','Aspiring Haryanvi actress finds inspiration in her family\'s love'],[fb+'dancing-to-success-three-dynamic-josh-dance-creators-earning-big-423371.html','','Dancing to success: three Josh dance creators earning big'],[fb+'exploring-india-s-culinary-treasures-meet-3-food-creators-earning-big-426577.html','','Exploring India\'s culinary treasures: 3 food creators earning big']];
+$('aPR').innerHTML=PR.map(([u,i,t])=>`<a class="art" href="${u}">${i?`<img loading="lazy" src="img/${i}.webp" alt="">`:`<div class="ph">FilmiBeat</div>`}<div><b class="ext">${t}</b><span>FilmiBeat, 2024</span></div></a>`).join('');
+const BL=[['https://zetapp.in/blog/5-common-mistakes-to-avoid-when-applying-for-a-personal-loan-in-india','s090','5 common mistakes to avoid when applying for a personal loan','Zet App · fintech'],['https://hireonixai.com/blogs/how-ai-is-revolutionizing-recruitment-streamlining-talent-acquisition','s091','How AI is changing recruitment','Hireonix AI · AI and SaaS'],['https://informa-systems.vercel.app/blogs/case-study-how-northern-virginia-criminal-justice-academy-modernized-their-assessments-with-informa-systems','s092','Case study: how a justice academy modernised its assessments','Informa Systems · SaaS']];
+$('aBlog').innerHTML=BL.map(([u,i,t,s])=>`<a class="art" href="${u}"><img loading="lazy" src="img/${i}.webp" alt=""><div><b class="ext">${t}</b><span>${s}</span></div></a>`).join('');
+
+const V1=[['EgLRxTuKKBM','Prayag Polymers','Brand intro · writer and assistant director'],['UF9fzdQFaZk','Prayag Polymers','TVC · writer and assistant director'],['zYNIWIHQchM','Perfume Booth','YouTube ad · writer and assistant director'],['t7FqcOIMOAA','Perfume Booth','YouTube ad · writer and assistant director'],['3bN3OAPyyWg','Renault Kwid India','Testimonial · writer and assistant director'],['CVBWoL1U-F0','Renault Kwid India','Testimonial · writer and assistant director'],['AIr1tbLR5QY','Ujjivan Small Finance Bank','Business intro · writer and director'],['lp7tlHSPh5Y','MM Foam','Business intro · writer and director'],['xcP4y8INWOY','Dailee','Animated TVC · writer and director'],['6_G8H4kSphE','Saroj','Business intro · writer and director'],['B34VFjEuIRE','Lotus Leaf','Business intro · writer and director'],['-X2pjAtY1tQ','TopHatter','Infographic video · writer and director'],['QjzZ2dxlLa4','Sauda Khara Khara','Podcast · concept and producer'],['VVr1ne5Ls6g','Sauda Khara Khara','Podcast · concept and producer'],['jaxgHZabG24','Sauda Khara Khara','Podcast · concept and producer'],['y_9MWG8bPtk','Sauda Khara Khara','Podcast · concept and producer']];
+const V2=[['QKB_C2Wg0-o','Short film',''],['iyTYxFU4i5E','Short film',''],['Eb6XDL0Lyeg','Music video',''],['H4r8rISFIz4','YouTube video','Trend'],['kKG0EJgLnxk','YouTube video','Government update'],['sYlr0jM9RpM','YouTube video','Finance'],['9eYkMiSHod0','YouTube video','Tech'],['6P5B3s5YAzc','YouTube video','Tech'],['aLCDq1V-GEY','Josh TVC',''],['Yg43ojOw5XM','Josh promotion',''],['pa16Xj6ScR8','Josh promotion',''],['pfjDqYyeP7s','Josh promotion','']];
+const vc=a=>a.map(([id,n,t])=>`<a class="vc" href="https://www.youtube.com/watch?v=${id}"><div class="th"><img loading="lazy" src="img/yt_${id}.webp" alt="${n} video thumbnail"></div><b class="ext">${n}</b>${t?`<span>${t}</span>`:''}</a>`).join('');
+$('vB2B').innerHTML=vc(V1);$('vB2C').innerHTML=vc(V2);
+
+const J=[
+['Nov 2025 – now','Senior Content Strategy Manager, central content team lead','AppsForBharat · Sri Mandir, 4 apps and websites','Content strategy for four apps and websites, a team of 6 FTEs, 12 freelancers and 2 agencies, an AI production pipeline, GEO/AEO, and communication for India, US and Canada.'],
+['2022 – 2025','Content Strategy Manager','VerSe Innovations · Josh, Dailyhunt, OneIndia, ValueLeaf','Grew DAU 8% and creators 12% on Josh, launched Creator Pro, took OneIndia YouTube past 500K subscribers, ran B2B content at 3.2x ROAS and built pitch decks for five properties. Content strategy for US clients and influencers.'],
+['2021 – 2022','Content Strategist, Social Commerce','Trell · live social commerce','Built a creator community from scratch; creator-led UGC campaigns that lifted reach, GMV and conversion.'],
+['2020 – 2021','Senior Content Operations Specialist','ByteDance · TikTok','Content curation, quality standards and feed recommendations for millions of daily users; notification strategy lifted CTR and retention 12%.'],
+['2018 – 2020','Content Operations Specialist, Entertainment','Alibaba UC Browser · via TCS','Video and online content operations across South and Southeast Asia, 9% month-on-month growth; supported the Qualcomm (US) account.'],
+['2014 – 2018','Social Media Analyst, Digital Content Executive','HCL Technologies · AT&T (US) account','B2B blogs and email programmes for a US enterprise client, cross-platform social analysis and weekly reporting to leadership.'],
+['2013 – 2014','Media Analyst','IBM India','Social listening, sentiment monitoring, dashboards, email communications and C-suite newsletters.']];
+$('jobs').innerHTML=J.map(j=>`<div class="job"><span class="d">${j[0]}</span><div><h3>${j[1]}</h3><div class="co">${j[2]}</div><p>${j[3]}</p></div></div>`).join('');
+
+for(const a of document.querySelectorAll('a[href^="http"]')){a.target='_blank';a.rel='noopener'}
+
+const lb=$('lb'),li=$('lbImg'),lc=$('lbCap');
+const show=k=>{lbI=(k+lbList.length)%lbList.length;li.src='img/'+lbList[lbI][0]+'.webp';li.alt=lbList[lbI][1];lc.textContent=lbList[lbI][1];lb.classList.add('on')};
+const hide=()=>lb.classList.remove('on');
+document.addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(b)show(+b.dataset.k)});
+lb.querySelector('.x').addEventListener('click',hide);
+lb.querySelector('.pv').addEventListener('click',()=>show(lbI-1));
+lb.querySelector('.nx').addEventListener('click',()=>show(lbI+1));
+lb.addEventListener('click',e=>{if(e.target===lb)hide()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')hide();if(e.key==='ArrowLeft')show(lbI-1);if(e.key==='ArrowRight')show(lbI+1)});
+
+
+const eager=()=>document.querySelectorAll('img[loading="lazy"]').forEach(i=>i.loading='eager');
+window.addEventListener('beforeprint',eager);if(matchMedia('print').matches)eager();
+const b=$('copy');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('rahulflexysharma@gmail.com');b.textContent='Copied'}catch(e){b.textContent='rahulflexysharma@gmail.com'}setTimeout(()=>b.textContent='Copy email',2200)});
+}
+</script>
+</body>
+</html>
